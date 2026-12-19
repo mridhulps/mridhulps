@@ -1,4 +1,4 @@
-Hi, I'm Shin 👋
+Hi, I'm Mridhul Ps 👋
 
 Flutter Developer
 
