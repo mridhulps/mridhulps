@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Shin 👋
 
-<!--
-**mridhulps/mridhulps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Flutter Developer
 
-Here are some ideas to get you started:
+I'm a Flutter developer passionate about building mobile applications with clean architecture and scalable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technical Skills
+
+- **Languages:** Dart
+- **Framework:** Flutter
+- **State Management:** BLoC
+- **Backend:** Firebase, REST APIs
+- **Local Storage:** Hive
+- **Dependency Injection:** GetIt
+- **Tools:** Git, GitHub, Android Studio, VS Code
+
+🚀 Featured Projects
+
+**1. Essell Marketing App**
+    - Business product and shop management application.
+    - Built with Flutter, BLoC, Firebase Firestore, Hive and Cloudinary.
+    - Implemented using Clean Architecture.
+
+**2. YouTube Downloader**
+    - Mobile application for downloading YouTube audio and video content.
+    - Implemented media access and playlist management.
+
+📫 Contact
+
+  - GitHub: https://github.com/mridhulps
+  - Email: mridhulshin.2001@gmail.com
